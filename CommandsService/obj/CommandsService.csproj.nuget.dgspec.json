@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "d:\\Practice Services\\CommandsService\\CommandsService.csproj": {}
+    "D:\\Practice Services\\CommandsService\\CommandsService.csproj": {}
   },
   "projects": {
-    "d:\\Practice Services\\CommandsService\\CommandsService.csproj": {
+    "D:\\Practice Services\\CommandsService\\CommandsService.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "d:\\Practice Services\\CommandsService\\CommandsService.csproj",
+        "projectUniqueName": "D:\\Practice Services\\CommandsService\\CommandsService.csproj",
         "projectName": "CommandsService",
-        "projectPath": "d:\\Practice Services\\CommandsService\\CommandsService.csproj",
+        "projectPath": "D:\\Practice Services\\CommandsService\\CommandsService.csproj",
         "packagesPath": "C:\\Users\\shaeel.khan\\.nuget\\packages\\",
-        "outputPath": "d:\\Practice Services\\CommandsService\\obj\\",
+        "outputPath": "D:\\Practice Services\\CommandsService\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -52,6 +52,10 @@
           "framework": "net10.0",
           "targetAlias": "net10.0",
           "dependencies": {
+            "AutoMapper": {
+              "target": "Package",
+              "version": "[15.1.1, )"
+            },
             "AutoMapper.Extensions.Microsoft.DependencyInjection": {
               "target": "Package",
               "version": "[12.0.1, )"

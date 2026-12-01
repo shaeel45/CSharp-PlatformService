@@ -1,10 +1,10 @@
 {
   "version": 2,
-  "dgSpecHash": "V51nDeRfQYA=",
+  "dgSpecHash": "GlrUSYuLk4s=",
   "success": true,
-  "projectFilePath": "d:\\Practice Services\\CommandsService\\CommandsService.csproj",
+  "projectFilePath": "D:\\Practice Services\\CommandsService\\CommandsService.csproj",
   "expectedPackageFiles": [
-    "C:\\Users\\shaeel.khan\\.nuget\\packages\\automapper\\12.0.1\\automapper.12.0.1.nupkg.sha512",
+    "C:\\Users\\shaeel.khan\\.nuget\\packages\\automapper\\15.1.1\\automapper.15.1.1.nupkg.sha512",
     "C:\\Users\\shaeel.khan\\.nuget\\packages\\automapper.extensions.microsoft.dependencyinjection\\12.0.1\\automapper.extensions.microsoft.dependencyinjection.12.0.1.nupkg.sha512",
     "C:\\Users\\shaeel.khan\\.nuget\\packages\\humanizer.core\\2.14.1\\humanizer.core.2.14.1.nupkg.sha512",
     "C:\\Users\\shaeel.khan\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.13\\microsoft.aspnetcore.openapi.10.0.13.nupkg.sha512",
@@ -22,6 +22,10 @@
     "C:\\Users\\shaeel.khan\\.nuget\\packages\\microsoft.entityframeworkcore.inmemory\\10.0.14\\microsoft.entityframeworkcore.inmemory.10.0.14.nupkg.sha512",
     "C:\\Users\\shaeel.khan\\.nuget\\packages\\microsoft.entityframeworkcore.relational\\10.0.14\\microsoft.entityframeworkcore.relational.10.0.14.nupkg.sha512",
     "C:\\Users\\shaeel.khan\\.nuget\\packages\\microsoft.extensions.dependencymodel\\10.0.14\\microsoft.extensions.dependencymodel.10.0.14.nupkg.sha512",
+    "C:\\Users\\shaeel.khan\\.nuget\\packages\\microsoft.identitymodel.abstractions\\8.14.0\\microsoft.identitymodel.abstractions.8.14.0.nupkg.sha512",
+    "C:\\Users\\shaeel.khan\\.nuget\\packages\\microsoft.identitymodel.jsonwebtokens\\8.14.0\\microsoft.identitymodel.jsonwebtokens.8.14.0.nupkg.sha512",
+    "C:\\Users\\shaeel.khan\\.nuget\\packages\\microsoft.identitymodel.logging\\8.14.0\\microsoft.identitymodel.logging.8.14.0.nupkg.sha512",
+    "C:\\Users\\shaeel.khan\\.nuget\\packages\\microsoft.identitymodel.tokens\\8.14.0\\microsoft.identitymodel.tokens.8.14.0.nupkg.sha512",
     "C:\\Users\\shaeel.khan\\.nuget\\packages\\microsoft.openapi\\2.12.2\\microsoft.openapi.2.12.2.nupkg.sha512",
     "C:\\Users\\shaeel.khan\\.nuget\\packages\\microsoft.visualstudio.solutionpersistence\\1.0.52\\microsoft.visualstudio.solutionpersistence.1.0.52.nupkg.sha512",
     "C:\\Users\\shaeel.khan\\.nuget\\packages\\mono.texttemplating\\3.0.0\\mono.texttemplating.3.0.0.nupkg.sha512",
@@ -36,12 +40,36 @@
   ],
   "logs": [
     {
+      "code": "NU1608",
+      "level": "Warning",
+      "message": "Detected package version outside of dependency constraint: AutoMapper.Extensions.Microsoft.DependencyInjection 12.0.1 requires AutoMapper (= 12.0.1) but version AutoMapper 15.1.1 was resolved.",
+      "projectPath": "D:\\Practice Services\\CommandsService\\CommandsService.csproj",
+      "warningLevel": 1,
+      "filePath": "D:\\Practice Services\\CommandsService\\CommandsService.csproj",
+      "libraryId": "AutoMapper",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
+    {
       "code": "NU1903",
       "level": "Warning",
-      "message": "Package 'AutoMapper' 12.0.1 has a known high severity vulnerability, https://github.com/advisories/GHSA-rvv3-g6hj-g44x",
-      "projectPath": "d:\\Practice Services\\CommandsService\\CommandsService.csproj",
+      "message": "Package 'AutoMapper' 15.1.1 has a known high severity vulnerability, https://github.com/advisories/GHSA-6vhm-j9h7-f9gh",
+      "projectPath": "D:\\Practice Services\\CommandsService\\CommandsService.csproj",
       "warningLevel": 1,
-      "filePath": "d:\\Practice Services\\CommandsService\\CommandsService.csproj",
+      "filePath": "D:\\Practice Services\\CommandsService\\CommandsService.csproj",
+      "libraryId": "AutoMapper",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "Package 'AutoMapper' 15.1.1 has a known high severity vulnerability, https://github.com/advisories/GHSA-gpwp-5797-mjff",
+      "projectPath": "D:\\Practice Services\\CommandsService\\CommandsService.csproj",
+      "warningLevel": 1,
+      "filePath": "D:\\Practice Services\\CommandsService\\CommandsService.csproj",
       "libraryId": "AutoMapper",
       "targetGraphs": [
         "net10.0"
